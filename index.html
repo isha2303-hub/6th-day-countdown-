@@ -1,0 +1,995 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Everything in 6 ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+
+background:linear-gradient(-45deg,#ff9a9e,#fad0c4,#ffd1dc,#ffc3a0);
+
+background-size:400% 400%;
+
+animation:bgMove 10s ease infinite;
+
+overflow-x:hidden;
+
+color:white;
+
+}
+
+@keyframes bgMove{
+
+0%{background-position:0% 50%;}
+
+50%{background-position:100% 50%;}
+
+100%{background-position:0% 50%;}
+
+}
+
+.hero{
+
+height:100vh;
+
+display:flex;
+
+flex-direction:column;
+
+justify-content:center;
+
+align-items:center;
+
+text-align:center;
+
+padding:30px;
+
+}
+
+.hero h1{
+
+font-size:55px;
+
+font-family:'Great Vibes',cursive;
+
+animation:heartbeat 2s infinite;
+
+}
+
+@keyframes heartbeat{
+
+50%{
+
+transform:scale(1.08);
+
+}
+
+}
+
+.hero h2{
+
+font-size:26px;
+
+margin-top:20px;
+
+}
+
+.hero p{
+
+max-width:700px;
+
+margin-top:20px;
+
+line-height:1.8;
+
+font-size:18px;
+
+}
+
+#countdown{
+
+margin-top:35px;
+
+font-size:28px;
+
+font-weight:bold;
+
+background:rgba(255,255,255,.18);
+
+padding:18px 30px;
+
+border-radius:20px;
+
+backdrop-filter:blur(12px);
+
+}
+
+.btn{
+
+margin-top:35px;
+
+padding:16px 35px;
+
+background:white;
+
+color:#ff4d88;
+
+border-radius:40px;
+
+text-decoration:none;
+
+font-weight:bold;
+
+transition:.4s;
+
+}
+
+.btn:hover{
+
+transform:scale(1.08);
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<section class="hero">
+
+<h1>Everything in 6 ❤️</h1>
+
+<h2>6 Days Left...</h2>
+
+<p>
+
+Every little thing today comes straight from my heart.
+
+Six reasons.
+
+Six memories.
+
+Six promises.
+
+Six dreams.
+
+Because only six days are left until my biggest surprise for you.
+
+</p>
+
+<div id="countdown"></div>
+
+<a href="#reasons" class="btn">
+
+Open Today's Surprise ❤️
+
+</a>
+
+</section>
+<!-- ❤️ 6 Reasons Section -->
+
+<section id="reasons" style="padding:80px 20px;">
+
+<h2 style="text-align:center;font-family:'Great Vibes',cursive;font-size:50px;margin-bottom:50px;">
+❤️ 6 Reasons Why I Love You ❤️
+</h2>
+
+<div class="card-container">
+
+<div class="love-card">
+<h3>❤️ Reason 1</h3>
+<p>Your smile makes even my darkest days brighter.</p>
+</div>
+
+<div class="love-card">
+<h3>🥹 Reason 2</h3>
+<p>You make me feel safe, loved and understood.</p>
+</div>
+
+<div class="love-card">
+<h3>🌸 Reason 3</h3>
+<p>Your kindness is one of the most beautiful things about you.</p>
+</div>
+
+<div class="love-card">
+<h3>💖 Reason 4</h3>
+<p>Every moment with you becomes a beautiful memory.</p>
+</div>
+
+<div class="love-card">
+<h3>🌙 Reason 5</h3>
+<p>I love dreaming about our future because you're in every dream.</p>
+</div>
+
+<div class="love-card">
+<h3>👑 Reason 6</h3>
+<p>Because you're my Aryu... and that's my favourite reason. ❤️</p>
+</div>
+
+</div>
+
+</section>
+
+<style>
+
+.card-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:25px;
+max-width:1200px;
+margin:auto;
+}
+
+.love-card{
+
+background:rgba(255,255,255,.18);
+
+backdrop-filter:blur(12px);
+
+padding:25px;
+
+border-radius:25px;
+
+text-align:center;
+
+transition:.4s;
+
+box-shadow:0 10px 25px rgba(0,0,0,.15);
+
+}
+
+.love-card:hover{
+
+transform:translateY(-12px) scale(1.03);
+
+}
+
+.love-card h3{
+
+margin-bottom:15px;
+
+}
+
+</style>
+
+<script>
+
+const targetDate=new Date("July 17, 2026 00:00:00").getTime();
+
+setInterval(()=>{
+
+const now=new Date().getTime();
+
+const distance=targetDate-now;
+
+const days=Math.floor(distance/(1000*60*60*24));
+
+const hours=Math.floor((distance%(1000*60*60*24))/(1000*60*60));
+
+const minutes=Math.floor((distance%(1000*60*60))/60000);
+
+const seconds=Math.floor((distance%(60000))/1000);
+
+document.getElementById("countdown").innerHTML=
+`${days} Days ${hours} Hours ${minutes} Minutes ${seconds} Seconds ❤️`;
+
+},1000);
+
+</script><!-- ❤️ 6 Favourite Memories -->
+
+<section id="memories" style="padding:80px 20px;">
+
+<h2 style="text-align:center;font-family:'Great Vibes',cursive;font-size:50px;margin-bottom:50px;">
+📖 6 Favourite Memories 📖
+</h2>
+
+<div class="flip-container">
+
+<div class="flip-card">
+<div class="flip-inner">
+<div class="front">💖 Memory 1</div>
+<div class="back">The day we started talking and I realised you were going to become someone very special in my life. ❤️</div>
+</div>
+</div>
+
+<div class="flip-card">
+<div class="flip-inner">
+<div class="front">🥰 Memory 2</div>
+<div class="back">The moment I realised that my happiness had quietly started depending on your smile. ❤️</div>
+</div>
+</div>
+
+<div class="flip-card">
+<div class="flip-inner">
+<div class="front">🌸 Memory 3</div>
+<div class="back">The moments when you made me smile even on the days I felt low. 😊</div>
+</div>
+</div>
+
+<div class="flip-card">
+<div class="flip-inner">
+<div class="front">✨ Memory 4</div>
+<div class="back">Every "Good Morning" and "Good Night" message became a beautiful part of my day. 💕</div>
+</div>
+</div>
+
+<div class="flip-card">
+<div class="flip-inner">
+<div class="front">🌙 Memory 5</div>
+<div class="back">Every little moment of care and support reminded me how lucky I am. 🤍</div>
+</div>
+</div>
+
+<div class="flip-card">
+<div class="flip-inner">
+<div class="front">❤️ Memory 6</div>
+<div class="back">Every memory with you is my favourite because every moment with you is unforgettable. ❤️</div>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<style>
+
+.flip-container{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+gap:25px;
+
+max-width:1200px;
+
+margin:auto;
+
+}
+
+.flip-card{
+
+height:220px;
+
+perspective:1000px;
+
+}
+
+.flip-inner{
+
+position:relative;
+
+width:100%;
+
+height:100%;
+
+transition:transform .8s;
+
+transform-style:preserve-3d;
+
+}
+
+.flip-card:hover .flip-inner{
+
+transform:rotateY(180deg);
+
+}
+
+.front,.back{
+
+position:absolute;
+
+width:100%;
+
+height:100%;
+
+backface-visibility:hidden;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+text-align:center;
+
+padding:20px;
+
+border-radius:25px;
+
+background:rgba(255,255,255,.18);
+
+backdrop-filter:blur(12px);
+
+box-shadow:0 10px 25px rgba(0,0,0,.15);
+
+}
+
+.back{
+
+transform:rotateY(180deg);
+
+}
+
+</style><!-- ❤️ 6 Things I Admire About You -->
+
+<section id="admire" style="padding:80px 20px;">
+
+<h2 style="text-align:center;font-family:'Great Vibes',cursive;font-size:50px;margin-bottom:40px;">
+🌹 6 Things I Admire About You 🌹
+</h2>
+
+<div class="accordion">
+
+<div class="item">
+<button>😊 1. Your Smile</button>
+<div class="content">
+<p>Your smile has a magical way of making even my hardest days brighter.</p>
+</div>
+</div>
+
+<div class="item">
+<button>🤍 2. Your Kind Heart</button>
+<div class="content">
+<p>Your kindness and the way you care for people is something I truly admire.</p>
+</div>
+</div>
+
+<div class="item">
+<button>💪 3. Your Strength</button>
+<div class="content">
+<p>No matter what life throws at you, you always find the courage to move forward.</p>
+</div>
+</div>
+
+<div class="item">
+<button>🌟 4. Your Support</button>
+<div class="content">
+<p>You always make me feel understood, safe and loved.</p>
+</div>
+</div>
+
+<div class="item">
+<button>😂 5. The Happiness You Bring</button>
+<div class="content">
+<p>You turn ordinary moments into unforgettable memories just by being there.</p>
+</div>
+</div>
+
+<div class="item">
+<button>❤️ 6. Simply You</button>
+<div class="content">
+<p>I don't admire you because you're perfect. I admire you because you're genuinely you.</p>
+</div>
+</div>
+
+</div>
+
+<style>
+
+.accordion{
+max-width:900px;
+margin:auto;
+}
+
+.item{
+margin:15px 0;
+}
+
+.item button{
+width:100%;
+padding:18px;
+font-size:18px;
+border:none;
+border-radius:18px;
+background:rgba(255,255,255,.2);
+color:white;
+font-weight:bold;
+cursor:pointer;
+backdrop-filter:blur(12px);
+}
+
+.content{
+display:none;
+padding:18px;
+margin-top:8px;
+border-radius:18px;
+background:rgba(255,255,255,.15);
+line-height:1.8;
+}
+
+</style>
+
+<script>
+
+document.querySelectorAll(".item button").forEach(btn=>{
+
+btn.onclick=function(){
+
+const content=this.nextElementSibling;
+
+content.style.display=
+content.style.display==="block" ? "none":"block";
+
+}
+
+});
+
+</script><!-- ❤️ 6 Promises Timeline -->
+
+<section id="promises" style="padding:80px 20px;">
+
+<h2 style="text-align:center;font-family:'Great Vibes',cursive;font-size:50px;margin-bottom:50px;">
+🤝 6 Promises For You 🤝
+</h2>
+
+<div class="timeline">
+
+<div class="timeline-item">
+<div class="dot"></div>
+<div class="box">
+<h3>🤍 Promise 1</h3>
+<p>I promise to stand beside you through every season of life.</p>
+</div>
+</div>
+
+<div class="timeline-item">
+<div class="dot"></div>
+<div class="box">
+<h3>🌸 Promise 2</h3>
+<p>I promise to always respect your feelings and your dreams.</p>
+</div>
+</div>
+
+<div class="timeline-item">
+<div class="dot"></div>
+<div class="box">
+<h3>💖 Promise 3</h3>
+<p>I promise to choose trust, honesty and understanding every single day.</p>
+</div>
+</div>
+
+<div class="timeline-item">
+<div class="dot"></div>
+<div class="box">
+<h3>🫂 Promise 4</h3>
+<p>I promise to be your biggest supporter in every challenge you face.</p>
+</div>
+</div>
+
+<div class="timeline-item">
+<div class="dot"></div>
+<div class="box">
+<h3>✨ Promise 5</h3>
+<p>I promise to keep creating beautiful memories with you.</p>
+</div>
+</div>
+
+<div class="timeline-item">
+<div class="dot"></div>
+<div class="box">
+<h3>❤️ Promise 6</h3>
+<p>I promise that no matter how much time passes, I'll keep choosing you with all my heart.</p>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<style>
+
+.timeline{
+max-width:850px;
+margin:auto;
+position:relative;
+}
+
+.timeline::before{
+content:"";
+position:absolute;
+left:20px;
+top:0;
+bottom:0;
+width:4px;
+background:white;
+opacity:.4;
+}
+
+.timeline-item{
+position:relative;
+padding-left:60px;
+margin-bottom:35px;
+}
+
+.dot{
+position:absolute;
+left:10px;
+top:12px;
+width:22px;
+height:22px;
+background:white;
+border-radius:50%;
+box-shadow:0 0 15px white;
+}
+
+.box{
+background:rgba(255,255,255,.18);
+backdrop-filter:blur(12px);
+padding:20px;
+border-radius:20px;
+box-shadow:0 10px 25px rgba(0,0,0,.15);
+transition:.3s;
+}
+
+.box:hover{
+transform:translateX(8px);
+}
+
+</style><!-- ✨ 6 Dreams With You -->
+
+<section id="dreams" style="padding:80px 20px;">
+
+<h2 style="text-align:center;font-family:'Great Vibes',cursive;font-size:50px;margin-bottom:50px;">
+✨ 6 Dreams With You ✨
+</h2>
+
+<div class="dream-grid">
+
+<div class="dream" onclick="toggleDream(this)">
+<h3>🌅 Dream 1</h3>
+<p>I dream of watching beautiful sunsets with you, hand in hand.</p>
+</div>
+
+<div class="dream" onclick="toggleDream(this)">
+<h3>✈️ Dream 2</h3>
+<p>I dream of travelling to new places and collecting unforgettable memories together.</p>
+</div>
+
+<div class="dream" onclick="toggleDream(this)">
+<h3>🎂 Dream 3</h3>
+<p>I dream of celebrating every birthday and every achievement by your side.</p>
+</div>
+
+<div class="dream" onclick="toggleDream(this)">
+<h3>🏡 Dream 4</h3>
+<p>I dream of building a peaceful future filled with love, laughter and endless support.</p>
+</div>
+
+<div class="dream" onclick="toggleDream(this)">
+<h3>🤝 Dream 5</h3>
+<p>I dream that no matter what life brings, we always choose each other.</p>
+</div>
+
+<div class="dream" onclick="toggleDream(this)">
+<h3>❤️ Dream 6</h3>
+<p>My biggest dream is simply to grow old with you and never stop loving you.</p>
+</div>
+
+</div>
+
+<style>
+
+.dream-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+max-width:1100px;
+margin:auto;
+}
+
+.dream{
+background:rgba(255,255,255,.18);
+backdrop-filter:blur(12px);
+padding:25px;
+border-radius:30px;
+text-align:center;
+cursor:pointer;
+transition:.4s;
+min-height:140px;
+display:flex;
+flex-direction:column;
+justify-content:center;
+}
+
+.dream:hover{
+transform:scale(1.05);
+}
+
+.dream p{
+display:none;
+margin-top:15px;
+line-height:1.8;
+}
+
+</style>
+
+<script>
+
+function toggleDream(card){
+
+const text=card.querySelector("p");
+
+if(text.style.display==="block"){
+text.style.display="none";
+}else{
+text.style.display="block";
+}
+
+}
+
+</script>
+
+</section><!-- ❤️ Secret Love Letter -->
+
+<section style="padding:90px 20px;text-align:center;">
+
+<h2 style="font-family:'Great Vibes',cursive;font-size:52px;margin-bottom:40px;">
+💌 One Last Thing...
+</h2>
+
+<div class="envelope" onclick="openEnvelope()">
+
+<div class="cover">
+💌
+</div>
+
+</div>
+
+<div id="secretLetter" class="secret-letter">
+
+<h2>To My Dearest Aryu ❤️</h2>
+
+<p>
+
+If you've reached here...
+
+thank you for reading every little piece of my heart.
+
+Today was all about six—
+
+six reasons,
+
+six memories,
+
+six promises,
+
+six dreams...
+
+but none of them can ever fully describe how much you truly mean to me.
+
+Every smile of yours becomes my happiness.
+
+Every achievement of yours feels like my own.
+
+Every moment with you becomes a memory I never want to lose.
+
+You're not just someone I love...
+
+You're my favourite person,
+
+my safe place,
+
+my biggest comfort,
+
+and the most beautiful chapter of my life.
+
+This is only Day 6...
+
+and I still have so much more waiting for you.
+
+So don't stop smiling...
+
+because the best surprise is still on its way.
+
+I love you endlessly.
+
+❤️
+
+Forever Yours,
+
+<b>Your Isha</b>
+
+</p>
+
+</div>
+
+</section>
+
+<style>
+
+.envelope{
+
+width:180px;
+
+height:130px;
+
+background:white;
+
+margin:auto;
+
+border-radius:12px;
+
+cursor:pointer;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+font-size:60px;
+
+transition:.5s;
+
+box-shadow:0 15px 35px rgba(0,0,0,.25);
+
+}
+
+.envelope:hover{
+
+transform:scale(1.08) rotate(-3deg);
+
+}
+
+.secret-letter{
+
+display:none;
+
+margin:40px auto;
+
+max-width:900px;
+
+background:rgba(255,255,255,.18);
+
+backdrop-filter:blur(12px);
+
+padding:35px;
+
+border-radius:30px;
+
+line-height:2;
+
+animation:fadeLetter .8s;
+
+}
+
+@keyframes fadeLetter{
+
+from{
+
+opacity:0;
+
+transform:translateY(40px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+</style>
+
+<script>
+
+function openEnvelope(){
+
+document.querySelector(".envelope").style.display="none";
+
+document.getElementById("secretLetter").style.display="block";
+
+document.getElementById("secretLetter").scrollIntoView({
+
+behavior:"smooth"
+
+});
+
+}
+
+</script><!-- ❤️ Final Goodbye -->
+
+<section style="padding:100px 20px;text-align:center;">
+
+<h2 style="font-family:'Great Vibes',cursive;font-size:55px;">
+❤️ See You Tomorrow ❤️
+</h2>
+
+<p style="max-width:800px;margin:30px auto;font-size:20px;line-height:2;">
+
+Thank you for spending these moments with me.
+
+Today was filled with six little pieces of my heart...
+
+but tomorrow, another beautiful chapter is waiting.
+
+One day closer...
+
+One heartbeat closer...
+
+One surprise closer...
+
+Until then...
+
+Keep smiling.
+
+Keep believing in us.
+
+And never forget that someone loves you more than words can ever explain.
+
+❤️
+
+</p>
+
+<button onclick="celebrateLove()" class="btn">
+💖 Send Me One More Smile 💖
+</button>
+
+<div id="celebrateMessage" style="display:none;margin-top:35px;font-size:28px;font-family:'Great Vibes',cursive;">
+🥹 Your smile is my favourite place in the world. ❤️
+</div>
+
+</section>
+
+<footer style="padding:35px;text-align:center;opacity:.8;">
+Made with endless love ❤️ by Your Isha
+</footer>
+
+<script>
+
+function celebrateLove(){
+
+document.getElementById("celebrateMessage").style.display="block";
+
+for(let i=0;i<35;i++){
+
+let heart=document.createElement("div");
+
+heart.innerHTML="❤️";
+
+heart.style.position="fixed";
+heart.style.left=Math.random()*100+"vw";
+heart.style.top="100vh";
+heart.style.fontSize=(20+Math.random()*20)+"px";
+heart.style.pointerEvents="none";
+heart.style.transition="transform 4s linear, opacity 4s";
+
+document.body.appendChild(heart);
+
+setTimeout(()=>{
+heart.style.transform="translateY(-120vh)";
+heart.style.opacity="0";
+},50);
+
+setTimeout(()=>{
+heart.remove();
+},4200);
+
+}
+
+}
+
+</script>
+</body>
+
+</html>
